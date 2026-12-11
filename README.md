@@ -2,7 +2,4 @@
 
 Software Engineer | 🦀 Rust | Mobile | ☁️ Backend | Temenos Transact Expert | Apache Fineract
 
-Buiding Fusecore
-
-
 
